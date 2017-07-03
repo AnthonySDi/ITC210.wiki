@@ -16,37 +16,37 @@ Anthony Stenberg-Di Geronimo (stenbergdigeronimo@gmail.com)
 Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 ### Schedule & Deliverables
-7/1
+6/30
 
 * Client Interview
 
 * Development Staging Server
 
-7/8
+7/7
 
 * Project Proposal
 
 * Project Schedule
 
-7/15
+7/14
 
 * Information Architecture
 
 * Wordpress & Github
 
-7/22
+7/21
 
 * Wireframes
 
 * Wordpress Content & Menu System
 
-7/29
+7/28
 
 * Visual Design
 
 * Prototype Theme Creation
 
-8/5
+8/4
 
 * Design Specifications
 
@@ -54,7 +54,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 * Visual Design Implementation & Development
 
-8/19
+8/18
 
 * Final Website & Hand-off
 
