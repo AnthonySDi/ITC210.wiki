@@ -26,12 +26,11 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 * Project Proposal
 
-* Project Schedule
+* [Schedule Project](https://docs.google.com/document/d/1LUX1lVGQungzGDyxxqjiFC4FPiqCKzyD2hCgSu-CySo/edit?usp=sharing)
 
 7/14
 
-* Information Architecture
-
+* [Information Architecture](https://docs.google.com/document/d/1Y3AUFJhVR3Fv7fXus_NDMmZGTllAfnd4X8qL4DUGK0o/edit?usp=sharing)
 * Wordpress & Github
 
 7/21
