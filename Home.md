@@ -24,7 +24,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 7/7
 
-* [Project Proposal](www.dannfreydesign.com/web210/doc/web210proposal.pdf)
+* [Project Proposal](http://www.dannfreydesign.com/web210/doc/web210proposal.pdf)
 
 * [Schedule Project](https://docs.google.com/document/d/1LUX1lVGQungzGDyxxqjiFC4FPiqCKzyD2hCgSu-CySo/edit?usp=sharing)
 
