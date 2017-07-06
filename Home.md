@@ -18,7 +18,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 ### Schedule & Deliverables
 6/30
 
-* Client Interview
+* [Client Interview](https://docs.google.com/document/d/1zUWDlATW-0vyGHHEqlmpMN2NeD3jXefswMEjCb-s2YY/edit?usp=sharing)
 
 * Development Staging Server
 
