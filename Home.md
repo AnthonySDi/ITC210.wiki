@@ -20,7 +20,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 * [Client Interview](https://docs.google.com/document/d/1zUWDlATW-0vyGHHEqlmpMN2NeD3jXefswMEjCb-s2YY/edit?usp=sharing)
 
-* Development Staging Server
+* [Development Staging Server](http://www.dannfreydesign.com/web210/)
 
 7/7
 
