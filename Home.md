@@ -35,7 +35,9 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 7/21
 
-* Wireframes
+* [Desktop Wireframes](www.dannfreydesign.com/web210/doc/kcvcwireframes.pdf)
+
+* [Mobile Wireframes](www.dannfreydesign.com/web210/doc/mobilewireframes.pdf)
 
 * Wordpress Content & Menu System
 
@@ -56,7 +58,6 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 8/18
 
 * Final Website & Hand-off
-
 
 
 
