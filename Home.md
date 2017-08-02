@@ -43,11 +43,11 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 7/28
 
-* [Visual Design 1](https://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual1.pdf)
-* [Visual Design 2](https://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual2.pdf)
-* [Visual Design 3](https://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual3.pdf)
+* [Visual Design 1](http://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual1.pdf)
+* [Visual Design 2](http://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual2.pdf)
+* [Visual Design 3](http://www.dannfreydesign.com/web210/visualdesigns/kcvcvisual3.pdf)
 
-* [Prototype Theme Creation](https://docs.google.com/document/d/1x8JWZItTV9WwwONnWqEe89gGa6qDV19uSj9XfsVtaqM/edit?usp=sharing)
+* Prototype Theme Creation
 
 8/4
 
