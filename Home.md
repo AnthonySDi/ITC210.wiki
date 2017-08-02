@@ -51,7 +51,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 8/4
 
-* Design Specifications
+* [Design Specifications](https://docs.google.com/document/d/1hxipCaclKRTBe4vfoEs6TrE0jRMguKDuLrQKkKbafyA/edit?ts=59825fba)
 
 * Visual Assets
 
@@ -60,7 +60,6 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 8/18
 
 * Final Website & Hand-off
-
 
 
 
