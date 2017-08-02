@@ -39,7 +39,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 * [Mobile Wireframes](http://www.dannfreydesign.com/web210/doc/mobilewireframes.pdf)
 
-* Wordpress Content & Menu System
+* [Wordpress Content & Menu System](https://docs.google.com/document/d/1Ojkfh8WD5jLrUzH9q3y5x2dIl-uhn2jb65Tm88pHjjs/edit?usp=sharing)
 
 7/28
 
