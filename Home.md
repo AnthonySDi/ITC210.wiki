@@ -51,7 +51,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 8/4
 
-* [Design Specifications and Visual Assets](https://docs.google.com/document/d/1hxipCaclKRTBe4vfoEs6TrE0jRMguKDuLrQKkKbafyA/edit?ts=59825fba)
+* [Design Specifications & Visual Assets](https://docs.google.com/document/d/1hxipCaclKRTBe4vfoEs6TrE0jRMguKDuLrQKkKbafyA/edit?ts=59825fba)
 
 * Visual Design Implementation & Development
 
