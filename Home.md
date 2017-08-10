@@ -60,7 +60,7 @@ Hsuan-Yu (Bella) Chen (bellachen.nyc@gmail.com)
 
 * Final Website & Hand-off
 
-
+* [Google Doc for how to use](https://docs.google.com/document/d/1QPJ6O1fQuOpGxutYOwSyVRRL88HNMYg-_Fjv1qZMSLw/edit?usp=sharing)
 
 
 
